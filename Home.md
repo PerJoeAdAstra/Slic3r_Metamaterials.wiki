@@ -11,4 +11,4 @@ To use the extra settings you can either
   These menu options will disappear if switching to a preset
 
 - Right click on an individual shape and go into settings. This will bring up a menu where you can add the metamaterial 
-  infill to the specific shape. The metamaterial options are under infill
+  infill to the specific shape. The metamaterial options are under infill.
