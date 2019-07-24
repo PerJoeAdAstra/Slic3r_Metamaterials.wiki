@@ -10,7 +10,7 @@ h corresponds to the arrow height from bottom point to top point, l corresponds 
 h
 
 ## Custom
-Custom is made to be used with the custom python script () which takes a list of points or an SVG converted using Sinhao's SVG to project (Github: https://github.com/Shinao/PathToPoints - Online Converter: https://shinao.github.io/PathToPoints/) and converts it to a txt file formatted to work with this infill. The file must be named "infill.txt" and be in the same folder as the modified slic3r executable
+Custom is made to be used with the custom python script (Github: https://github.com/PerJoeAdAstra/Metamaterial-custom-infill-tool) which takes a list of points or an SVG converted using Sinhao's SVG to project (Github: https://github.com/Shinao/PathToPoints - Online Converter: https://shinao.github.io/PathToPoints/) and converts it to a txt file formatted to work with this infill. The file must be named "infill.txt" and be in the same folder as the modified slic3r executable
 
 # Other parameters
 infill angle - is the angle of the infill direction. This is separate from the fill angle as that effects the rectilinear solid infill layers
