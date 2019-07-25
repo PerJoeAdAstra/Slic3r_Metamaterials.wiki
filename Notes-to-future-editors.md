@@ -1,6 +1,6 @@
 This section has nothing to do with how to run this version of Slic3r however is more about information about the project. If you've clicked on this thinking it will help you run it, you're in the wrong place. If you want to implement more changes or are curious on how these patterns were made, this is the right place.
-
-## Patterns
+#Patterns
+## Hexagon Pattern
 This is a brief talk-through of how the hexagon pattern works.
 - A bounding box of the exterior polygon is made (the polygon outline for that layer). It is rotated to the desired infill angle so as the pattern can be generated horizontally
 - The infill generation starts with a single "cell" of the pattern. It then tessellates this pattern vertically by moving the centre and re-adding the points until it reached This cell is then generated vertically across the bounding box. 
@@ -11,3 +11,6 @@ This is a brief talk-through of how the hexagon pattern works.
 
 ## Custom
 The custom path only differs in the way that polylines are used instead of polygons as not all of the paths are closed.
+
+# Adding/ Removing pattern
+This commit adding the arrowhead pattern shows all the relevant changes that need to be made in order add a new infill pattern: https://github.com/PerJoeAdAstra/Slic3r_Metamaterials/commit/a67c3f9f3fb8db0401fe58d6e91bfcb028bfd7e7
