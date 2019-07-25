@@ -13,7 +13,7 @@ Listed here are the details on how the **h**, **l** and **theta** parameters eff
 ## Re-entrant star
 The hexagon patterns are scaled by the fill density. **h** corresponds to the distance from the hexagon point to the outmost star point and **l** corresponds to the distance between the star point and the inside star points.
 
-https://github.com/PerJoeAdAstra/Slic3r_Metamaterials/blob/master/images/re-star.svg
+![Re-entrant Stars](https://github.com/PerJoeAdAstra/Slic3r_Metamaterials/blob/master/images/re-star.svg)
 
 ## Custom
 Custom is made to be used with the custom python script (Github: https://github.com/PerJoeAdAstra/Metamaterial-custom-infill-tool) which takes a list of points or an SVG converted using Sinhao's SVG to project (Github: https://github.com/Shinao/PathToPoints - Online Converter: https://shinao.github.io/PathToPoints/) and converts it to a txt file formatted to work with this infill. The file **must** be named "infill.txt" and be in the same folder as the modified slic3r executable.
